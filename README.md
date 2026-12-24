@@ -1,5 +1,11 @@
 <img src="assets/hero.svg" width="100%" alt="spideyyy-man. I build AI assistants, websites that move, and apps.">
 
+<p align="center"><a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
+
+<img src="assets/h-web.svg" width="100%" alt="Caught in my web">
+
+<img src="assets/web.svg" width="100%" alt="Spider web map of my projects">
+
 <img src="assets/h-reel.svg" width="100%" alt="Now showing">
 
 <img src="assets/showreel.svg" width="100%" alt="Showreel of JARVIS, ALPHA-2, SpeakUI, HAB, AI Company and claude-setup">
@@ -40,3 +46,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=spideyyy-man&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages">
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=spideyyy-man&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak"></p>
+
+<a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="assets/footer.svg" width="100%" alt="Let us connect on LinkedIn"></a>
+
+<p align="center"><a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
