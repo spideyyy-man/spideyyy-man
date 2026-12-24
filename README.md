@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" width="100%" alt="spideyyy-man. I build AI assistants, websites that move, and apps.">
 
-<p align="center"><a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/ahamedhaaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
 
 <img src="assets/h-web.svg" width="100%" alt="Caught in my web">
 
@@ -47,6 +47,6 @@
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=spideyyy-man&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak"></p>
 
-<a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="assets/footer.svg" width="100%" alt="Let us connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/ahamedhaaroon"><img src="assets/footer.svg" width="100%" alt="Let us connect on LinkedIn"></a>
 
-<p align="center"><a href="https://www.linkedin.com/in/ahamed-haaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/ahamedhaaroon"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
